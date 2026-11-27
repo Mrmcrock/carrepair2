@@ -1,1 +1,32 @@
-/* mobile view */
+/* Mobile view */
+
+/* Tablet / iPad */
+@media screen and (min-width: 700px) {
+
+}
+
+/* Desktop */
+@media screen and (min-width: 1000px) {
+
+    .contact-information {
+        display: flex;
+    }
+
+    .contact-information .address, .phone, .tax, .email {
+        display: flex;
+        justify-content: center;
+    }
+
+    .contact-information .address p{
+        margin: 0;
+        margin-top: 22px;
+    }
+
+	.contact-information  .phone p. , .tax p, .email p{
+		text-align: center;
+	}
+    .contact-information .left-out {
+        display: block;
+    }
+
+}

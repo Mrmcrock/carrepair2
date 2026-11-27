@@ -13,7 +13,7 @@
 		justify-content: center;
 		margin: 30px 0px 0px 0px;
 		padding: 0px;
-		border: 2px solid black;
+		/*border: 2px solid black;*/
 		background-color: #faf8f7;
 		width: 100%;
 	}
@@ -89,10 +89,10 @@
         margin: auto;
         padding-top: 1px;
         padding-bottom: 40px;
-        border: 2px solid black;
+        /*border: 2px solid black;*/
         background-color: #faf8f7;
     }
-    .row1 #affordable-prices, .row1 #extensive-warranty, .row1 #fast-service , .row3 #engine-maintenace{
+    .row1 #affordable-prices, .row1 #extensive-warranty, .row1 #fast-service{
         display: flex;
         flex-direction: row;
         align-items: flex-start;
@@ -101,47 +101,31 @@
         margin: 30px 10px 10px 10px;
         padding: 0px;
     }
-	.row3 #engine-maintenace{
-        display: flex;
-        flex-direction: row;
-        align-items: flex-start;
-        justify-content: center;
-        text-align: left;
-        margin: 30px 10px 10px 10px;
-        padding: 0px;
-    }
-    .row-img1, .row-img2, .row-img3, .row3 .img1{
+    .row-img1, .row-img2, .row-img3{
         display: flex;
         align-items: flex-start;
         margin-top: 0px;
     }
 
-    .row-text1, .row-text2, .row-text3, .row3-text {
+    .row-text1, .row-text2, .row-text3{
         text-align: left;
         margin-left: 20px;
         width: 230px;
     }
 
-    .row-text1 p, .row-text2 p, .row-text3 p, .row3-text p{
+    .row-text1 p, .row-text2 p, .row-text3 p, .Feature-service-content p{
         margin-top: 0px;
         margin-bottom: 0px;
         color: #78706f;
     }
-	.row3-text p{
-		width: 25em;
-        margin-top: 0px;
-        margin-bottom: 0px;
+    .row-text1 a, .row-text2 a, .row-text3 a, .Feature-service-content a{
         color: #78706f;
     }
 
-    .row-text1 a, .row-text2 a, .row-text3 a, .row3-text a{
-        color: #78706f;
-    }
-
-    .row-text1 a:hover, .row-text2 a:hover, .row-text3 a:hover, .row3-text a:hover{
+    .row-text1 a:hover, .row-text2 a:hover, .row-text3 a:hover, .Feature-service-content a:hover{
         color: black;
     }
-    .row-text1 h3, .row-text2 h3, .row-text3 h3 , .row3-text h3{
+    .row-text1 h3, .row-text2 h3, .row-text3 h3{
         margin-top: 0px;
     }
     .row2 {
@@ -151,8 +135,8 @@
         margin: auto;
         margin-top: 5px;
         padding-top: 1px;
-        padding-bottom: 40px;
-        border: 2px solid black;
+        padding-bottom: 45px;
+        /*border: 2px solid black;*/
     }
 	.row2-container{
 		margin: auto;
@@ -164,7 +148,7 @@
         justify-content: center;
         width: 95%;
         margin: auto;
-		border: 2px solid black;
+		/*border: 2px solid black;*/
     }
     .row2-img1 {
         display: flex;
@@ -212,12 +196,28 @@
         margin-top: -105px;
         margin-bottom: -40px;
     }
-}
-.row3 .title{
-	display: flex;
-	justify-content: center;
-	align-items: center;
-}
-.row3 .title h2{
-	color: #78706f;
+	.Feature-service-content .title{
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}
+	.Feature-service-content .title h2{
+		color: #78706f;
+	}
+	.Feature-service-content{
+		width: 940px;
+		margin: 0px auto;
+	}
+	.Feature-service-grid{
+		display: grid;
+		grid-template-columns: auto auto;
+		gap: 40px;
+	}
+	.Feature-service-grid .grid-item-container{
+		display: flex;
+	}
+	.Feature-service-content h4{
+		margin-top: 0px;
+		color: #78706f;
+	}
 }
