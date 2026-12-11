@@ -1,5 +1,6 @@
-/* mobile view */
-.header{
+
+/* Mobile view */
+.header {
 	display: flex;
 	align-items: center;
 	justify-content: center;
@@ -8,50 +9,137 @@
 	width: 400px;
 	margin: 2px 2px;
 }
+
 #mySearch {
 	display: none;
 }
 
-/* Tablet/Ipad view */
-@media screen and (min-width: 700px) {
-	.header{
-		background-color: #E9E9E9;
+
+/* Tablet / iPad view */
+@media screen and (min-width: 700px) and (max-width: 999px) {
+	.header {
+		background-color: #688362;
 		display: flex;
-		align-items: center;
 		justify-content: center;
 		height: 150px;
-		width: 700px;
-		border: 2px solid black;
+		width: 100%;
+		margin: 0;
 	}
+
+	.header-container {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		width: 100%;
+	}
+
+	
 	#mySearch {
 		display: block;
 		width: 100%;
-		font-size: 18px;
+		font-size: 14px;
 		padding: 2px;
 		border: 1px solid #ddd;
 	}
+
+	.menu {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		justify-content: center;
+		width: 100%;
+		margin-left: 80px;
+		padding: 30px 70px;
+		margin-top: 0px;
+		box-sizing: border-box;
+	}
+
+	.menu a {
+		margin-left: 0;
+		color: white;
+		text-decoration: none;
+		font-size: 20px;
+		margin-right: 20px;
+	}
+
+	.menu .special-href {
+		color: #FF6600;
+		text-decoration: none;
+	}
+
+	.menu a:hover {
+		opacity: 0.7;
+	}
 }
+
 
 /* Laptop view */
 @media screen and (min-width: 1000px) {
-	.header{
+	.header {
 		background-color: #E9E9E9;
-		/*background-color: #FF6600;*/
 		display: flex;
 		align-items: center;
 		justify-content: center;
 		height: 150px;
 		width: 1345px;
-		border: 2px solid black;
 	}
-	.header-container{
+
+	.header-container {
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		justify-content: center;
+		justify-content: flex-end;
 		margin-left: 12px;
-		border: 2px solid black;
-		width: 1023px;
+		width: 1003px;
+		height: 100%;
+	}
+	.header-container > div:first-child {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		justify-content: space-between;
+		width: 100%;
+		margin-right: 300px;
+	}
+	.logoabox {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		justify-content: center;
+		width: 100%;
+	}
+	.logo {
+		margin-left: 150px;
+		background-color: #E9E9E9;
+	}
+	.logo img {
+		width: 285px;
+	}
+
+	.search-box-content {
+		display: flex;
+		align-items: center;
+		justify-content: flex-end;
+		margin-top: 0;
+		margin-right: -150px;
+	}
+
+	.search-box-content form {
+		display: flex;
+		align-items: center;
+		margin-top: 20px;
+	}
+
+	.search-box-content input {
+		font-size: 16px;
+		padding: 8px;
+		border: 1px solid #ddd;
+	}
+
+	.search-box-content button {
+		padding: 8px 12px;
+		cursor: pointer;
 	}
 	#mySearch {
 		display: block;
@@ -60,7 +148,8 @@
 		padding: 2px;
 		border: 1px solid #ddd;
 	}
-	.menu{
+
+	.menu {
 		display: flex;
 		flex-direction: row;
 		align-items: center;
@@ -69,24 +158,80 @@
 		margin-left: 0px;
 		padding-top: 12px;
 		padding-bottom: 12px;
-		width: 1023px;
+		width: 1003px;
 	}
-	.menu a{
+
+	.menu a {
 		margin-left: 35px;
 		color: white;
 		text-decoration: none;
-
 	}
-	.menu .special-href{
+
+	.menu .special-href {
 		margin-left: 35px;
 		color: #FF6600;
 		text-decoration: none;
 	}
-	.menu .special-href:hover{
+
+	.menu .special-href:hover,
+	.menu a:hover {
 		opacity: 0.7;
 	}
-	.menu a:hover{
-		opacity: 0.7;
+}
+
+
+/* Monitor view */
+@media screen and (min-width: 1600px) {
+	/*.header {
+		background-color: #E9E9E9;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		height: 150px;
+		width: 100%;
 	}
 
+	.header-container {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		width: 1200px;
+	}
+
+	#mySearch {
+		display: block;
+		width: 100%;
+		font-size: 18px;
+		padding: 2px;
+		border: 1px solid #ddd;
+	}
+
+	.menu {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		justify-content: center;
+		background-color: #688362;
+		margin-left: 0;
+		padding-top: 12px;
+		padding-bottom: 12px;
+		width: 1200px;
+	}
+
+	.menu a {
+		margin-left: 35px;
+		color: white;
+		text-decoration: none;
+	}
+
+	.menu .special-href {
+		margin-left: 35px;
+		color: #FF6600;
+		text-decoration: none;
+	}
+
+	.menu .special-href:hover,	.menu a:hover {
+		opacity: 0.7;
+	}*/
 }

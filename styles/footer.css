@@ -1,32 +1,88 @@
+
 /* Mobile view */
 
+.footer-content {
+    background-color: #7a7a7a;
+    padding: 20px;
+    color: white;
+	width: 90%;
+    margin: auto;
+}
+
+.footer-content h2 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.footer-content h3 {
+    font-size: 12px;
+    margin: 0;
+}
+
+.footer-content p {
+    font-size: 12px;
+    line-height: 23px;
+    margin: 0;
+}
+
+.footer-content a,
+.footer-content span {
+    color: orange;
+}
+
+/* Contact Information */
+
+.contact-content > div {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #999;
+    padding: 8px 0;
+}
+
+.contact-content .address {
+    flex-wrap: wrap;
+}
+
+.contact-content .left-out {
+    width: 100%;
+    padding-left: 45px;
+}
+
+.contact-content .phone, .contact-content .tax, .contact-content .email {
+    gap: 3px;
+}
+
 /* Tablet / iPad */
+
 @media screen and (min-width: 700px) {
+
+    .footer-content {
+        display: flex;
+		flex-direction: row;
+		justify-content: space-between;
+        gap: 35px;
+    }
 
 }
 
 /* Desktop */
+
 @media screen and (min-width: 1000px) {
 
-    .contact-information {
+    .footer-content {
         display: flex;
+		flex-direction: row;
+		justify-content: space-between;
+        gap: 60px;
+        width: 70%;
+        margin: auto;
+        padding: 20px;
+        background-color: #7a7a7a;
+		border-radius: 10px;
     }
-
-    .contact-information .address, .phone, .tax, .email {
-        display: flex;
-        justify-content: center;
-    }
-
-    .contact-information .address p{
-        margin: 0;
-        margin-top: 22px;
-    }
-
-	.contact-information  .phone p. , .tax p, .email p{
+	.contact-content .left-out {
 		text-align: center;
 	}
-    .contact-information .left-out {
-        display: block;
-    }
-
 }

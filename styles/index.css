@@ -48,9 +48,15 @@
         color: #ff6600;
         text-decoration: none;
     }
-.row2 .appointment{
-    display: none;
-}
+	.row2 .appointment{
+		display: none;
+	}
+	.grid-item-container img{
+		
+	}
+	.grid-item-container {
+		text-align: center;
+	}
 
 /* Tablet/Ipad view */
 @media screen and (min-width: 700px) {
